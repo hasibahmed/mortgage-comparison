@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "mortgage-comparison"
+version = "0.1.0"
+description = "\"Compares principal payments across mortgage deals"
+authors = ["Hasib Ahmed <hasib@hasib-ahmed.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "3.11.9"
+pandas = "^2.3.3"
+matplotlib = "^3.10.7"
+numpy = "^2.3.4"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
